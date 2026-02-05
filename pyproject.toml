@@ -1,0 +1,14 @@
+[project]
+name = "agentappointments"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic==1.18.3",
+    "bcrypt==5.0.0",
+    "langchain-openai==1.1.7",
+    "langgraph==1.0.7",
+    "langgraph-checkpoint-sqlite==3.0.3",
+    "load-dotenv==0.1.0",
+    "sqlalchemy==2.0.46",
+]
